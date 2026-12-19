@@ -1,0 +1,6 @@
+{
+  "name": "جسر KDT–ArtCAM | مولّد Post Processor ومحول TCN",
+  "description": "أداة هندسية لإنشاء ملفات Post Processor (.con) لبرنامج ArtCAM وتحويل ملفات G-Code مباشرة إلى صيغة TPA Albatros / TpaCAD (.tcn) لماكينات CNC من شركة KDT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
